@@ -1,0 +1,10 @@
+{
+  "/": [
+    {
+      "path": "/test",
+      "controller": "HomeController",
+      "method": "GET",
+      "action": "index"
+    }
+  ]
+}
